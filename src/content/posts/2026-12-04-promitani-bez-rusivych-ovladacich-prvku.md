@@ -1,13 +1,14 @@
 ---
-title: "Promítání bez rušivých ovládacích prvků"
+title: Promítání bez rušivých ovládacích prvků
 date: 2026-12-04
-category: "Novinky"
-description: "Při promítání teď můžete skrýt ovládací prvky Živé tabule a nechat vyniknout samotný nástroj. Lišty se dají kdykoliv znovu vyvolat — myší i dotykem."
+category: Novinky
+description: >-
+  Při promítání teď můžete skrýt ovládací prvky Živé tabule a nechat vyniknout
+  samotný nástroj. Lišty se dají kdykoliv znovu vyvolat — myší i dotykem.
 ---
-
 # Více prostoru pro to, co právě učíte
 
-Při promítání je důležité, aby pozornost žáků patřila obsahu na tabuli, ne ovládacím prvkům kolem něj. Proto přibyla do nastavení Živé tabule možnost **Skrytí ostatních prvků**.
+Při promítání je důležité, aby pozornost žáků patřila obsahu na tabuli, ne ovládacím prvkům kolem něj. Proto přibyl do nastavení Živé tabule **režim soustředění**.
 
 Po zapnutí se skryje horní panel, spodní lišta i úvodní texty. Na úvodní obrazovce zůstávají viditelná tlačítka aplikací, takže si můžete vybrat nástroj přímo z přehledu. Když už nástroj používáte, získá více prostoru samotný jeho obsah.
 
