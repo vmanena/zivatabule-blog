@@ -22,7 +22,9 @@ Synchronizují se pouze vybrané předvolby:
 - oblíbené sady Spojovačky a její nastavení míchání otázek a délky hry,
 - velikost písma ve Velkém textu.
 
-Neukládají se jména žáků, výsledky, soubory, poznámky ani obsah tabule. Nepřenáší se ani celé úložiště prohlížeče.
+Běžná synchronizace nastavení nepřenáší seznamy žáků, výsledky, soubory, poznámky ani obsah tabule. Nepřenáší ani celé úložiště prohlížeče.
+
+[Profily tříd](/clanky/2026-12-10-profily-trid-pripravu-na-dalsi-hodinu-mate-po-ruce/) se ukládají odděleně od těchto předvoleb. Profil vytvořený po přihlášení může obsahovat i seznam žáků. Ukládá se do účtu šifrovaně a synchronizuje se samostatně, i když vypnete synchronizaci nastavení. Profil vytvořený bez přihlášení zůstává jen v daném prohlížeči a po přihlášení se do účtu automaticky nepřenese.
 
 ### Co ví Živá tabule o přihlášeném uživateli
 
