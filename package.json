@@ -14,6 +14,6 @@
     "check:social": "node scripts/validate-social-images.mjs"
   },
   "dependencies": {
-    "astro": "^7.4.14"
+    "astro": "^7.5.0"
   }
 }
