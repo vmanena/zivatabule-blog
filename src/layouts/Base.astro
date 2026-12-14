@@ -32,6 +32,7 @@ const absoluteImage = socialImage ? new URL(socialImage, Astro.site ?? Astro.url
         </a>
         <a class="external" href="https://tipy.zivatabule.cz/">Inspirace a návody ↗</a>
         <a class="external" href="https://zivatabule.cz/">Otevřít tabuli ↗</a>
+        <a class="nav-support" href="https://zivatabule.cz/podpora"><span aria-hidden="true">♥</span> Podpořte nás</a>
       </nav>
     </header>
     <main><slot/></main>
@@ -49,3 +50,11 @@ const absoluteImage = socialImage ? new URL(socialImage, Astro.site ?? Astro.url
     </footer>
   </body>
 </html>
+
+<style>
+  .nav { flex-wrap: wrap; gap: 12px 16px; padding-block: 12px; }
+  .nav-support { display: inline-flex; align-items: center; gap: 6px; background: #ffcd32; color: #003d4c; border-radius: 6px; padding: 8px 12px; font-size: .95rem; font-weight: 650; text-decoration: none; white-space: nowrap; }
+  .nav-support:hover { background: #f5bc18; color: #003d4c; }
+  @media (max-width: 700px) { .brand-group { flex-basis: 100%; } .nav { justify-content: flex-start; } }
+  @media (max-width: 520px) { .nav-support { font-size: .85rem; } }
+</style>
