@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "npm run check:posts && astro build && npm run check:social",
+    "build": "npm run check:posts && astro build && npm run check:social && node -e \"const id=process.env.CF_PAGES_COMMIT_SHA; if(id) require('node:fs').writeFileSync('dist/build-id.txt',require('node:crypto').createHash('sha256').update(id).digest('hex'))\"",
     "preview": "astro preview",
     "astro": "astro",
     "check:posts": "node scripts/validate-posts.mjs",
