@@ -13,7 +13,7 @@ jobs:
       pull-requests: write
       checks: read
       statuses: read
-    uses: vmanena/github-workflows/.github/workflows/astro-shared.yml@6cf398e8cb251f976072b573874905c02a33bde1
+    uses: vmanena/github-workflows/.github/workflows/astro-shared.yml@b8f7fa71eeaf971847dc2d6e22509f4049df99d5
     with:
       url: https://blog.zivatabule.cz/
       publish: ${{ github.event_name != 'push' }}
