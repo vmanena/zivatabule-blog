@@ -1,0 +1,19 @@
+name: Astro updates
+on:
+  schedule:
+    - cron: '29 6 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/astro-updates.yml']
+concurrency: astro-updates
+jobs:
+  astro:
+    permissions:
+      contents: write
+      pull-requests: write
+      checks: read
+      statuses: read
+    uses: vmanena/hesla/.github/workflows/astro-shared.yml@24c2c5246368c6a0ea328719bbcc6f96f628297d
+    with:
+      url: https://blog.zivatabule.cz/
+      publish: ${{ github.event_name != 'push' }}
